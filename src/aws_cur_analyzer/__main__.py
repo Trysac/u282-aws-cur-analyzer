@@ -96,3 +96,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     except Exception as e:  # pragma: no cover - unexpected errors
         print(f"Error: {e}", file=sys.stderr)
         return 2
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
